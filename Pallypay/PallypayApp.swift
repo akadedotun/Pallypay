@@ -1,17 +1,12 @@
-//
-//  PallypayApp.swift
-//  Pallypay
-//
-//  Created by Ayodimeji Adedotun on 13/09/2025.
-//
-
 import SwiftUI
 
 @main
-struct PallypayApp: App {
+struct PallyPayApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationView {
+                HomeView()
+            }
         }
     }
 }
